@@ -17,3 +17,6 @@ copy the steam id 3790341300 into "WorkshopAddonId": ""
 4: after that upload all addons plugins configs into your server ftp.
 5: restart server or load plugin for the test. 
 
+Server commands:
+1: !stats
+2: !Score
